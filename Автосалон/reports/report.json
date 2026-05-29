@@ -1,0 +1,12 @@
+{
+  "total_sold": 5,
+  "revenue": 15500500.0,
+  "avg_price": 3100100.0,
+  "profit": -199500.0,
+  "top_brands": {
+    "Toyota": 2,
+    "Hyundai": 1,
+    "Honda": 1
+  },
+  "avg_age": 2023.6
+}

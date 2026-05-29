@@ -1,0 +1,16 @@
+id,brand,model,year,price,status,sale_date,sale_price
+1,Toyota,Camry,2023,2850000.0,продан,2026-02-25,2800000.0
+2,Hyundai,Solaris,2024,1950000.0,продан,2026-01-10,1880000.0
+3,Toyota,RAV4,2023,3500000.0,продан,2026-03-15,3400000.0
+4,Toyota,Land Cruiser Prado,2024,6500000.0,в наличии,,
+5,Lexus,LX 600,2024,12000000.0,в наличии,,
+6,BMW,X5 xDrive40i,2024,8500000.0,в наличии,,
+7,Mercedes-Benz,GLE 450,2024,9200000.0,в наличии,,
+8,Audi,Q7 55 TFSI,2024,8800000.0,в наличии,,
+9,Kia,Sorento Premium,2024,4200000.0,в наличии,,
+10,Hyundai,Tucson,2024,3800000.0,в наличии,,
+11,Volkswagen,Tiguan Highline,2024,4500000.0,в наличии,,
+12,Toyota,Hilux Black,2024,5200000.0,в наличии,,
+13,Lada,Vesta Sport,2024,2200000.0,в наличии,,
+14,Honda,CR-V Executive,2024,4200000.0,продан,2026-03-26,4220000.0
+15,Nissan,Qashqai Tekna,2024,3200000.0,продан,2026-03-25,3200500.0
